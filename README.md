@@ -25,4 +25,4 @@ The script uses NumPy to generate 50 values per parameter and calculate flow and
 
 ## Limitations
 
-The model assumes steady, fully developed laminar flow in rigid circular vessels with constant Newtonian viscosity. Some simulated conditions, including the baseline flow of 71.81 mL/s, may violate the laminar-flow assumption; the baseline is a theoretical reference, not a normal physiological flow measurement. The model is not clinically validated. The group must verify sources, review the code and align the report and presentation with this implementation before submission. ChatGPT assisted with packaging and documentation.
+The model assumes steady, fully developed laminar flow in rigid circular vessels with constant Newtonian viscosity. Some simulated conditions, including the baseline flow of 71.81 mL/s, may violate the laminar-flow assumption; the baseline is a theoretical reference, not a normal physiological flow measurement. 
